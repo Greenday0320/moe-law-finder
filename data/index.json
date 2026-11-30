@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T00:35:23.216Z",
+  "updatedAt": "2026-11-30T01:45:54.119Z",
   "count": 272,
   "laws": [
     {
@@ -3928,14 +3928,14 @@
     },
     {
       "id": "000885",
-      "mst": "283423",
+      "mst": "286297",
       "name": "한국교직원공제회법",
       "category": "법률",
       "categoryRaw": "법률",
       "department": "교육부",
-      "promulgationDate": "20260219",
-      "enforcementDate": "20260820",
-      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=283423",
+      "promulgationDate": "20260526",
+      "enforcementDate": "20261127",
+      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=286297",
       "departments": [
         "교원양성연수과"
       ],
