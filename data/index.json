@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T01:45:54.119Z",
+  "updatedAt": "2026-12-07T01:41:14.600Z",
   "count": 272,
   "laws": [
     {
@@ -79,14 +79,14 @@
     },
     {
       "id": "000899",
-      "mst": "286083",
+      "mst": "280021",
       "name": "고등교육법",
       "category": "법률",
       "categoryRaw": "법률",
       "department": "교육부",
-      "promulgationDate": "20260519",
-      "enforcementDate": "20261120",
-      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=286083",
+      "promulgationDate": "20251202",
+      "enforcementDate": "20261203",
+      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=280021",
       "departments": [
         "교원양성연수과",
         "대학정책과",
@@ -100,14 +100,14 @@
     },
     {
       "id": "002233",
-      "mst": "291931",
+      "mst": "288157",
       "name": "고등교육법 시행령",
       "category": "시행령",
       "categoryRaw": "대통령령",
       "department": "교육부",
-      "promulgationDate": "20261119",
-      "enforcementDate": "20261120",
-      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=291931",
+      "promulgationDate": "20260721",
+      "enforcementDate": "20261203",
+      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=288157",
       "departments": [
         "대학정책과",
         "평생학습정책과",
@@ -322,14 +322,14 @@
     },
     {
       "id": "000886",
-      "mst": "286085",
+      "mst": "286357",
       "name": "교원의 지위 향상 및 교육활동 보호를 위한 특별법",
       "category": "법률",
       "categoryRaw": "법률",
       "department": "교육부",
-      "promulgationDate": "20260519",
-      "enforcementDate": "20261120",
-      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=286085",
+      "promulgationDate": "20260602",
+      "enforcementDate": "20261203",
+      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=286357",
       "departments": [
         "교원정책과",
         "교원양성연수과"
@@ -338,14 +338,14 @@
     },
     {
       "id": "002566",
-      "mst": "273699",
+      "mst": "292199",
       "name": "교원의 지위 향상 및 교육활동 보호를 위한 특별법 시행령",
       "category": "시행령",
       "categoryRaw": "대통령령",
       "department": "교육부",
-      "promulgationDate": "20250916",
-      "enforcementDate": "20250919",
-      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=273699",
+      "promulgationDate": "20261201",
+      "enforcementDate": "20261203",
+      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=292199",
       "departments": [
         "교원정책과",
         "교원양성연수과"
@@ -2191,14 +2191,14 @@
     },
     {
       "id": "009621",
-      "mst": "286061",
+      "mst": "286431",
       "name": "유아교육법",
       "category": "법률",
       "categoryRaw": "법률",
       "department": "교육부",
-      "promulgationDate": "20260519",
-      "enforcementDate": "20261120",
-      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=286061",
+      "promulgationDate": "20260602",
+      "enforcementDate": "20261203",
+      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=286431",
       "departments": [
         "영유아정책총괄과"
       ],
@@ -2206,14 +2206,14 @@
     },
     {
       "id": "009872",
-      "mst": "245761",
+      "mst": "292017",
       "name": "유아교육법 시행규칙",
       "category": "시행규칙",
       "categoryRaw": "교육부령",
       "department": "교육부",
-      "promulgationDate": "20221201",
-      "enforcementDate": "20230101",
-      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=245761",
+      "promulgationDate": "20261119",
+      "enforcementDate": "20261203",
+      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=292017",
       "departments": [
         "영유아정책총괄과"
       ],
@@ -2227,7 +2227,7 @@
       "categoryRaw": "대통령령",
       "department": "교육부",
       "promulgationDate": "20261117",
-      "enforcementDate": "20261120",
+      "enforcementDate": "20261203",
       "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=291893",
       "departments": [
         "영유아정책총괄과"
@@ -2956,14 +2956,14 @@
     },
     {
       "id": "012309",
-      "mst": "234005",
+      "mst": "286435",
       "name": "진로교육법",
       "category": "법률",
       "categoryRaw": "법률",
       "department": "교육부",
-      "promulgationDate": "20210720",
-      "enforcementDate": "20220721",
-      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=234005",
+      "promulgationDate": "20260602",
+      "enforcementDate": "20261203",
+      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=286435",
       "departments": [
         "공교육진흥과"
       ],
@@ -3166,14 +3166,14 @@
     },
     {
       "id": "000851",
-      "mst": "279615",
+      "mst": "286439",
       "name": "평생교육법",
       "category": "법률",
       "categoryRaw": "법률",
       "department": "교육부",
-      "promulgationDate": "20251111",
-      "enforcementDate": "20260512",
-      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=279615",
+      "promulgationDate": "20260602",
+      "enforcementDate": "20261203",
+      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=286439",
       "departments": [
         "평생학습정책과",
         "산학협력지원과"
@@ -3182,14 +3182,14 @@
     },
     {
       "id": "008565",
-      "mst": "282217",
+      "mst": "292559",
       "name": "평생교육법 시행규칙",
       "category": "시행규칙",
       "categoryRaw": "교육부령",
       "department": "교육부",
-      "promulgationDate": "20251230",
-      "enforcementDate": "20260102",
-      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=282217",
+      "promulgationDate": "20261207",
+      "enforcementDate": "20261207",
+      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=292559",
       "departments": [
         "평생학습정책과",
         "산학협력지원과"
@@ -3198,14 +3198,14 @@
     },
     {
       "id": "003751",
-      "mst": "284897",
+      "mst": "292201",
       "name": "평생교육법 시행령",
       "category": "시행령",
       "categoryRaw": "대통령령",
       "department": "교육부",
-      "promulgationDate": "20260324",
-      "enforcementDate": "20260324",
-      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=284897",
+      "promulgationDate": "20261201",
+      "enforcementDate": "20261203",
+      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=292201",
       "departments": [
         "평생학습정책과",
         "산학협력지원과"
@@ -3536,14 +3536,14 @@
     },
     {
       "id": "000894",
-      "mst": "267343",
+      "mst": "286359",
       "name": "학교용지 확보 등에 관한 특례법",
       "category": "법률",
       "categoryRaw": "법률",
       "department": "교육부",
-      "promulgationDate": "20241220",
-      "enforcementDate": "20250621",
-      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=267343",
+      "promulgationDate": "20260602",
+      "enforcementDate": "20261203",
+      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=286359",
       "departments": [
         "지방교육재정과"
       ],
@@ -3551,14 +3551,14 @@
     },
     {
       "id": "005383",
-      "mst": "278277",
+      "mst": "292203",
       "name": "학교용지 확보 등에 관한 특례법 시행령",
       "category": "시행령",
       "categoryRaw": "대통령령",
       "department": "교육부",
-      "promulgationDate": "20251001",
-      "enforcementDate": "20251001",
-      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=278277",
+      "promulgationDate": "20261201",
+      "enforcementDate": "20261203",
+      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=292203",
       "departments": [
         "지방교육재정과"
       ],
@@ -3718,14 +3718,14 @@
     },
     {
       "id": "000857",
-      "mst": "230413",
+      "mst": "286363",
       "name": "학술진흥법",
       "category": "법률",
       "categoryRaw": "법률",
       "department": "교육부",
-      "promulgationDate": "20210323",
-      "enforcementDate": "20210623",
-      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=230413",
+      "promulgationDate": "20260602",
+      "enforcementDate": "20261203",
+      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=286363",
       "departments": [
         "학술연구정책과"
       ],
@@ -3748,14 +3748,14 @@
     },
     {
       "id": "005396",
-      "mst": "245227",
+      "mst": "292205",
       "name": "학술진흥법 시행령",
       "category": "시행령",
       "categoryRaw": "대통령령",
       "department": "교육부",
-      "promulgationDate": "20221108",
-      "enforcementDate": "20221108",
-      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=245227",
+      "promulgationDate": "20261201",
+      "enforcementDate": "20261203",
+      "detailLink": "https://www.law.go.kr/lsInfoP.do?lsiSeq=292205",
       "departments": [
         "학술연구정책과"
       ],
